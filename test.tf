@@ -16,3 +16,16 @@ resource "aws_iam_user" "test" {
     team = "qa"
   }
 }
+
+resource "aws_iam_user" "lin" {
+  force_destroy        = null
+  name                 = "lin"
+  path                 = "/"
+  permissions_boundary = null
+  tags = {
+    team = "qam"
+  }
+  tags_all = {
+    team = "qa"
+  }
+}
